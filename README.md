@@ -1,5 +1,5 @@
 ## Task 2: Make Cuts
-This is a fun and strategic game where two players take turns making cuts on a grid until everything is reduced to tiny $1 \times 1$ squares.
+This is a very simple strategic game where two players take turns making cuts on a grid until everything is reduced to tiny $1 \times 1$ squares.
 
 **System Overview:**
 Players alternate turns, making full-length cuts in either direction on the grid, working towards completely breaking it down.
